@@ -46,7 +46,7 @@ gem "jsonapi-serializer"
 
 gem "redis", "~> 5.0"
 
-gem "csv", "~> 3.2"
+gem "csv", "~> 3.3"
 
 gem "crass", ">= 1.0.7"
 
