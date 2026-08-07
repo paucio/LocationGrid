@@ -44,7 +44,7 @@ gem "faraday", "~> 2.7"
 
 gem "jsonapi-serializer"
 
-gem "redis", "~> 5.0"
+gem "redis", "~> 6.0"
 
 gem "csv", "~> 3.2"
 
